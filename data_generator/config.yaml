@@ -1,0 +1,8 @@
+# Configuration for data generator
+excel_file: "Assumptions.xlsx"
+demand_profile_sheet: "DemandShifts"
+re_profile_sheet: "REProfiles"
+solar_capacity_mw: 2.0
+wind_capacity_mw: 2.0
+solar_cuf: 0.19
+wind_cuf: 0.24

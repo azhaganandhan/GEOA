@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      # Place Assumptions.xlsx in the project root (same folder as this file), or change the host path.
+      - ./Assumptions.xlsx:/app/Assumptions.xlsx:ro
